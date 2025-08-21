@@ -4,7 +4,10 @@ import ProductCard from "./components/ProductCard";
 const App = () => {
   return (
     <div>
-      <div className="bg-indigo-400 m-5 grid grid-cols-4 gap-4 p-2 rounded-b-md">
+      <div className=" m-5 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 p-2 rounded-b-md">
+        <ProductCard />
+        <ProductCard />
+        <ProductCard />
         <ProductCard />
         <ProductCard />
         <ProductCard />
@@ -15,3 +18,5 @@ const App = () => {
 };
 
 export default App;
+
+// ** SM => MD => LG => XL =>2X ,ETC
